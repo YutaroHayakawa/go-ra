@@ -15,7 +15,7 @@ require (
 	golang.org/x/sys v0.50.0
 	golang.org/x/tools v0.53.0
 	gopkg.in/yaml.v3 v3.0.1
-	k8s.io/utils v0.0.0-20260707023825-cf1189d6abe3
+	k8s.io/utils v0.0.0-20261209134722-0fdc4ec4e9cd
 )
 
 require (
